@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MTP QA Standards — Hood Boss</title>
+<meta name="description" content="Hood Boss MTP QA Standards: MyTechPix documentation and photo workflow, knowledge check, new-hire quiz, and printable truck card.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="favicon.ico?v=1" sizes="48x48 32x32 16x16">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/favicon-192.png?v=1">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/favicon-512.png?v=1">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=1">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#0b1220;--card:#162033;--card2:#1b2942;--line:#2a3a56;--text:#f2f6fc;--muted:#a9b8cc;--green:#19e68c;--cyan:#35d3f4;--blue:#3b82f6;--red:#ff4d6d;--amber:#ffcc00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+header{border-left:4px solid var(--green);padding:4px 0 4px 16px;margin:8px 0 18px}
+.eyebrow{color:var(--green);font-weight:800;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase}
+h1{font-size:2rem;line-height:1.12;margin:.35rem 0}
+.sub{color:var(--muted);margin:.4rem 0 0;font-size:1.02rem}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:9px 18px;font-size:1rem;font-weight:650;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--green);color:#04140b;border-color:var(--green)}
+section.panel{display:none}section.panel.active{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:0 0 16px}
+.card h2{margin:0 0 10px;font-size:1.35rem}.card h3{color:var(--cyan);margin:18px 0 6px}
+.card p,.card li{color:#d7e1ee}.card ul{padding-left:1.25rem;margin:.5rem 0}
+.muted{color:var(--muted)} .blue{color:#7db4ff;font-weight:800}.green{color:var(--green);font-weight:800}.red{color:#ff8296;font-weight:800}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:18px 0}
+legend{font-weight:750;font-size:1.05rem;padding-top:18px}
+label.opt{display:flex;gap:12px;align-items:flex-start;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;cursor:pointer;min-height:52px}
+label.opt input{margin-top:4px;width:20px;height:20px;flex:0 0 auto}
+label.opt.correct{border-color:var(--green);outline:1px solid var(--green)}
+label.opt.wrong{border-color:var(--red);outline:1px solid var(--red)}
+.btn{min-height:48px;border:0;border-radius:999px;padding:12px 22px;font-size:1rem;font-weight:800;cursor:pointer;background:var(--green);color:#04140b}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.result{border-radius:14px;padding:14px 16px;margin-top:16px;display:none}
+.result.show{display:block}.result.pass{background:rgba(25,230,140,.14);border:1px solid var(--green)}
+.result.fail{background:rgba(255,77,109,.12);border:1px solid var(--red)}
+input[type="text"],input[type="date"]{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--text);padding:10px 14px;font-size:1rem;margin:6px 0 14px}
+.locked{text-align:center;padding:28px 18px}.lock{font-size:2.4rem}
+.truck{border:2px solid var(--green);border-radius:18px;padding:20px;background:#0e1a2e}
+.truck h2{margin-top:0}.truck table{width:100%;border-collapse:collapse}.truck td{border-top:1px solid var(--line);padding:10px 4px;vertical-align:top}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
+h1{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+#egg-toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px) scale(.92);background:var(--green);color:#04140b;font-weight:900;font-size:1.45rem;line-height:1.3;border-radius:28px;padding:24px 30px;box-shadow:0 16px 44px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;text-align:center;max-width:94vw;width:max-content}
+#egg-toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
+.fine{font-size:.68rem;color:#71839c}
+@media print{body{background:#fff;color:#000}nav.tabs,header .sub,footer,.no-print{display:none!important}main{max-width:none}.card,.truck{background:#fff;color:#000;border-color:#000}.card p,.card li,.muted{color:#000}section.panel{display:none!important}section#panel-truck{display:block!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="eyebrow">Hood Boss · MTP QA Program</div>
+  <h1>MTP QA Standards</h1>
+  <p class="sub">New-hire orientation. MyTechPix workflow. Pass both quizzes, then print your own truck card.</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="MTP QA Standards sections">
+  <button class="tab" role="tab" aria-selected="true" data-panel="brief">Brief</button>
+  <button class="tab" role="tab" aria-selected="false" data-panel="quiz">Quiz</button>
+  <button class="tab" role="tab" aria-selected="false" data-panel="newhire">New-hire quiz</button>
+  <button class="tab" role="tab" aria-selected="false" data-panel="truck">Truck card</button>
+</nav>
+
+<section class="panel active" id="panel-brief">
+  <div class="card">
+    <h2>Why the photo exists</h2>
+    <ul>
+      <li>Every photo is a legal record. It protects the cert, the company, and the client.</li>
+      <li>CECT renewal depends on documented IKECA / ANSI / NFPA 96 compliance.</li>
+      <li>Photos are evidence in fire investigations, insurance claims, and OSHA inspections.</li>
+      <li>Before/after proof gets paid faster and cuts callbacks.</li>
+      <li>Any eligibility or status change goes to IKECA within 30 days.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Portal color code</h2>
+    <p>MyTechPix jobs: <span class="blue">BLUE</span> before / start &nbsp;<span class="green">GREEN</span> after / complete &nbsp;<span class="red">RED</span> deficiency.</p>
+    <p>Publish unlocks only when Blue is complete, Green mirrors Blue, no open reds, and intervals are clean.</p>
+    <p class="muted">Portal: app.mytechpix.com/kec/hood-boss/jobs — KEC rows, click the date to enter.</p>
+  </div>
+  <div class="card">
+    <h2>Blue set — before</h2>
+    <p>First shot starts the clock. If it is not blue-outlined, the job has not started.</p>
+    <ul>
+      <li>Hood interior, all banks, filters in place</li>
+      <li>Duct access panels open, grease depth visible</li>
+      <li>Fan housing and wheel</li>
+      <li>Suppression links and tags, legible</li>
+      <li>Gauge or reference object in frame</li>
+      <li>Kitchen overview, as found</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Green set — after</h2>
+    <p>Same angles. Same lighting. Same components. Same gauge if the before had one.</p>
+    <ul>
+      <li>Hood banks clean, filters seated</li>
+      <li>Duct bare-metal, panels sealed and labeled</li>
+      <li>Fan wheel clean, housing wiped</li>
+      <li>Links reconnected, tags signed</li>
+      <li>Scrape-test with reference</li>
+      <li>Kitchen clear: no tools, no debris</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>During the job</h2>
+    <ul>
+      <li>Max gap between uploads is 45 minutes. Default practice is 30. A longer gap flags on the QA report.</li>
+      <li>See a defect: shoot wide then close-up, confirm the red outline, tag it, alert goes to QA, re-shoot the repair before green.</li>
+      <li>Process proof: scrape, wash, rinse, chemical dwell, scrape-test.</li>
+      <li>Tag every component: location, condition, action. Example: “Duct run 2 — 6 in crushed section, 12 ft from hood.”</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>What gets you flagged</h2>
+    <ul>
+      <li>Re-staging after photos once you have left the site</li>
+      <li>Cropping out a deficiency</li>
+      <li>Missing the first or last shot</li>
+      <li>Uploading from the camera roll out of sequence</li>
+      <li>Posting job photos on social media — IKECA Policy §7</li>
+      <li>Clock more than 2 minutes off automatic date and time</li>
+    </ul>
+  </div>
+</section>
+
+<section class="panel" id="panel-quiz">
+  <div class="card">
+    <h2>Pass to print</h2>
+    <p class="muted">10 questions. Need 8 correct. Misses show the right answer. Pass this quiz and the new-hire quiz once on this phone and the card stays unlocked.</p>
+    <label>Your name<input type="text" id="quiz-name" placeholder="Full name" autocomplete="name"></label>
+    <label>Date<input type="date" id="quiz-date"></label>
+    <form id="quiz-form"></form>
+    <div class="row">
+      <button class="btn" id="quiz-score" type="button">Score it</button>
+      <button class="btn secondary" id="quiz-clear" type="button">Clear answers</button>
+    </div>
+    <div class="result" id="quiz-result" role="status"></div>
+  </div>
+</section>
+
+<section class="panel" id="panel-newhire">
+  <div class="card">
+    <h2>CECT Documentation &amp; Photo Standards — New-Hire Quiz</h2>
+    <h3>Section 1: IKECA Certification &amp; Compliance</h3>
+    <p class="muted">This section covers IKECA certification requirements, compliance standards, and professional conduct expectations for CECT-certified technicians.</p>
+    <form id="newhire-form"></form>
+    <div class="row">
+      <button class="btn" id="newhire-score" type="button">Score it</button>
+      <button class="btn secondary" id="newhire-clear" type="button">Clear answers</button>
+    </div>
+    <div class="result" id="newhire-result" role="status"></div>
+  </div>
+</section>
+
+<section class="panel" id="panel-truck">
+  <div class="card locked" id="truck-locked">
+    <h2>Truck card</h2>
+    <div class="lock" aria-hidden="true">🔒</div>
+    <p id="truck-locked-text">Locked. Pass both quizzes first — the 10-question Quiz and the New-hire quiz.</p>
+  </div>
+  <div class="truck" id="truck-card" hidden>
+    <h2>MTP QA Standards — Truck Card</h2>
+    <p class="muted" id="truck-who"></p>
+    <table>
+      <tr><td><span class="blue">BLUE</span></td><td>Before / start. First blue-outlined shot starts the clock. Hood, open duct panels, fan, suppression tags, gauge, kitchen overview.</td></tr>
+      <tr><td><span class="green">GREEN</span></td><td>After / complete. Mirror the before angles and components. Same gauge or reference.</td></tr>
+      <tr><td><span class="red">RED</span></td><td>Deficiency. Wide, then close-up. Tag location, condition, action. Re-shoot the repair before green.</td></tr>
+      <tr><td><strong>Publish</strong></td><td>Blue complete, green mirrors blue, no open reds, intervals clean.</td></tr>
+      <tr><td><strong>Uploads</strong></td><td>Every 30 minutes by default. Never more than 45 minutes between uploads.</td></tr>
+      <tr><td><strong>Never</strong></td><td>No re-staging, no cropping out a deficiency, no job photos on social media.</td></tr>
+    </table>
+    <div class="row no-print"><button class="btn" type="button" onclick="window.print()">Print truck card</button></div>
+  </div>
+</section>
+
+<footer>
+  Hood Boss · MTP QA Standards · v1 — for field use. Keep the card in the truck.
+  <div class="fine">Easter egg fine print: tap the MTP QA Standards title five times and the title does a long victory wiggle with a big egg toast. No grease was consulted. The wiggle unlocks nothing, prints nothing, and definitely does not clean the fan for you.</div>
+</footer>
+</main>
+<div id="egg-toast" role="status">🥚🎉🐜 Victory wiggle! 🔥🛻💨<br>No grease was consulted. 🧼✨</div>
+<script>
+"use strict";
+const QUIZ=[
+ {q:"What starts the job clock?",a:["The first blue-outlined before shot","Clock-in on the paper timesheet","The green set","When the fan is pulled"],correct:0},
+ {q:"Publish unlocks when which set is true?",a:["Any three photos uploaded","Blue complete, green mirrors blue, no open reds, intervals clean","Manager texts approval","Red outlines are still open"],correct:1},
+ {q:"Max gap between uploads before a long-interval flag?",a:["15 minutes","45 minutes","2 hours","End of shift"],correct:1},
+ {q:"A deficiency photo must be followed by what before the green set?",a:["A social post","Nothing, red is optional","A resolution / repair photo","A cropped close-up that hides the defect"],correct:2},
+ {q:"Green set rule for angles?",a:["Any clean angle is fine","Mirror the before angles and components","Only the hood, skip the fan","Shoot after you leave the site"],correct:1},
+ {q:"Required narrative tag parts?",a:["Location, condition, action","Customer name only","Your nickname","Filter brand only"],correct:0},
+ {q:"Posting job photos on social media is:",a:["Encouraged for marketing","An IKECA Policy §7 violation","Fine if faces are cropped","Required for CEUs"],correct:1},
+ {q:"Device clock drift that flags you?",a:["More than 2 minutes off automatic date and time","More than 2 hours","Any manual timezone","GPS off is the only flag"],correct:0},
+ {q:"Which before shot is required?",a:["Parking lot only","Hood, open duct panels, fan, suppression tags, gauge, kitchen overview","A selfie","Invoice photo"],correct:1},
+ {q:"If the before shot included a grease gauge, the after shot needs:",a:["No reference","The same gauge or reference","A different angle so it looks cleaner","The gauge cropped out"],correct:1}
+];
+const NEWHIRE=[
+ {q:"What is the maximum time allowed to report a change in eligibility or certification status to IKECA?",a:["7 days","14 days","30 days","60 days"],correct:2}
+];
+const PASS_KEY="mtp-qa-standards-pass-v1";
+const NEWHIRE_PASS_KEY="mtp-qa-standards-newhire-pass-v1";
+function renderQuiz(formId,questions,prefix){
+  const form=document.getElementById(formId);
+  form.innerHTML=questions.map((item,i)=>`
+    <fieldset><legend>${i+1}. ${item.q}</legend>
+    ${item.a.map((opt,j)=>`<label class="opt"><input type="radio" name="${prefix}-${i}" value="${j}"><span>${opt}</span></label>`).join("")}
+    </fieldset>`).join("");
+}
+function scoreQuiz(formId,questions,prefix,resultId,passNeed,onPass){
+  const form=document.getElementById(formId);let score=0;let answered=0;
+  questions.forEach((item,i)=>{
+    const picked=form.querySelector(`input[name="${prefix}-${i}"]:checked`);
+    const labels=form.querySelectorAll(`input[name="${prefix}-${i}"]`);
+    labels.forEach((input,j)=>{
+      const label=input.closest("label");label.classList.remove("correct","wrong");
+      if(picked&&j===item.correct)label.classList.add("correct");
+      if(picked&&Number(picked.value)===j&&j!==item.correct)label.classList.add("wrong");
+    });
+    if(picked){answered++;if(Number(picked.value)===item.correct)score++;}
+  });
+  const box=document.getElementById(resultId);box.className="result show";
+  if(answered<questions.length){box.classList.add("fail");box.textContent=`Answer every question first — ${answered} of ${questions.length} answered.`;return;}
+  if(score>=passNeed){box.classList.add("pass");box.textContent=`PASS — ${score} of ${questions.length} correct.`;if(onPass)onPass(score);}
+  else{box.classList.add("fail");box.textContent=`Not yet — ${score} of ${questions.length} correct. Need ${passNeed}. The right answers are outlined in green.`;}
+}
+function clearQuiz(formId,resultId){
+  const form=document.getElementById(formId);form.reset();
+  form.querySelectorAll("label.opt").forEach(l=>l.classList.remove("correct","wrong"));
+  const box=document.getElementById(resultId);box.className="result";box.textContent="";
+}
+function refreshTruck(){
+  let mainPass=null,newhirePass=null;
+  try{
+    mainPass=JSON.parse(localStorage.getItem(PASS_KEY)||"null");
+    newhirePass=JSON.parse(localStorage.getItem(NEWHIRE_PASS_KEY)||"null");
+  }catch(e){}
+  const unlocked=Boolean(mainPass&&newhirePass);
+  document.getElementById("truck-locked").hidden=unlocked;
+  document.getElementById("truck-card").hidden=!unlocked;
+  if(unlocked){
+    if(mainPass.name||mainPass.date){
+      document.getElementById("truck-who").textContent=[mainPass.name,mainPass.date].filter(Boolean).join(" · ");
+    }
+  }else{
+    const missing=[];
+    if(!mainPass)missing.push("the 10-question Quiz");
+    if(!newhirePass)missing.push("the New-hire quiz");
+    document.getElementById("truck-locked-text").textContent=
+      "Locked. Still need: "+missing.join(" and ")+". Pass both quizzes to unlock the printable card.";
+  }
+  return unlocked;
+}
+renderQuiz("quiz-form",QUIZ,"quiz");
+renderQuiz("newhire-form",NEWHIRE,"newhire");
+document.getElementById("quiz-date").value=new Date().toISOString().slice(0,10);
+refreshTruck();
+document.getElementById("quiz-score").addEventListener("click",()=>{
+  scoreQuiz("quiz-form",QUIZ,"quiz","quiz-result",8,(score)=>{
+    const record={name:document.getElementById("quiz-name").value.trim(),date:document.getElementById("quiz-date").value,score:score,total:QUIZ.length};
+    try{localStorage.setItem(PASS_KEY,JSON.stringify(record));}catch(e){}
+    if(!refreshTruck()){
+      document.getElementById("quiz-result").textContent+=" One more step: pass the New-hire quiz to unlock the truck card.";
+    }
+  });
+});
+document.getElementById("quiz-clear").addEventListener("click",()=>clearQuiz("quiz-form","quiz-result"));
+document.getElementById("newhire-score").addEventListener("click",()=>{
+  scoreQuiz("newhire-form",NEWHIRE,"newhire","newhire-result",1,(score)=>{
+    const record={score:score,total:NEWHIRE.length,date:new Date().toISOString().slice(0,10)};
+    try{localStorage.setItem(NEWHIRE_PASS_KEY,JSON.stringify(record));}catch(e){}
+    if(!refreshTruck()){
+      document.getElementById("newhire-result").textContent+=" One more step: pass the 10-question Quiz to unlock the truck card.";
+    }
+  });
+});
+document.getElementById("newhire-clear").addEventListener("click",()=>clearQuiz("newhire-form","newhire-result"));
+document.querySelectorAll(".tab").forEach(tab=>{
+  tab.addEventListener("click",()=>{
+    document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t===tab?"true":"false"));
+    document.querySelectorAll("section.panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+tab.dataset.panel));
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+});
+let taps=0;let tapTimer=null;
+document.querySelector("h1").addEventListener("click",()=>{
+  taps++;clearTimeout(tapTimer);tapTimer=setTimeout(()=>{taps=0;},2500);
+  if(taps>=5){taps=0;
+    const wiggle=[
+      {transform:"rotate(0deg) scale(1)"},
+      {transform:"rotate(-2.4deg) scale(1.05)"},
+      {transform:"rotate(2.4deg) scale(1.05)"},
+      {transform:"rotate(-2deg) scale(1.04)"},
+      {transform:"rotate(2deg) scale(1.04)"},
+      {transform:"rotate(-1.4deg) scale(1.02)"},
+      {transform:"rotate(1.4deg) scale(1.02)"},
+      {transform:"rotate(-0.7deg)"},
+      {transform:"rotate(0deg) scale(1)"}
+    ];
+    document.querySelector("h1").animate(wiggle,{duration:1900,easing:"ease-in-out"});
+    const card=document.getElementById("truck-card");
+    if(card&&!card.hidden)card.animate(wiggle,{duration:1900,easing:"ease-in-out"});
+    const toast=document.getElementById("egg-toast");
+    toast.classList.add("show");
+    setTimeout(()=>toast.classList.remove("show"),4200);
+  }
+});
+if("serviceWorker" in navigator&&location.protocol.startsWith("http")){
+  navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
