@@ -2,11 +2,11 @@
 
 MyTechPix documentation and photo workflow for Hood Boss technicians: the Brief, the 10-question pass-to-print Quiz, the CECT Documentation & Photo Standards New-Hire Quiz, and the printable Truck card.
 
-Formerly live as "CECT Photo Standards" at https://cect-photo-standards.netlify.app — renamed to **MTP QA Standards** by Anthony on 2026-12-14 because the app teaches the MyTechPix workflow. The crossed-out "IKECA CECT Handbook v3.20" subtitle text was removed at the same time.
+Formerly "CECT Photo Standards" — renamed to **MTP QA Standards** by Anthony on 2026-12-14 because the app teaches the MyTechPix workflow. The crossed-out "IKECA CECT Handbook v3.20" subtitle text was removed at the same time, and the Netlify site was renamed the same day; the old cect-photo-standards.netlify.app link is dead.
 
 ## Open it
 
-- Live (pre-rename, until Anthony approves the deploy): https://cect-photo-standards.netlify.app
+- Live: https://mtp-qa-standards.netlify.app
 - Local: open `index.html` in a browser. Works on phone and desktop, installable to the home screen.
 
 ## How to use
